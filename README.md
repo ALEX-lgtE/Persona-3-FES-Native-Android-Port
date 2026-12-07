@@ -2,7 +2,7 @@
 
 **Standalone Android Application | ARM64 | Vulkan | Early Access v0.1.0**
 
-> **Release status:** v0.1.0 is in early access. The current tested build is a private development APK (build 31). A public APK and matching source package are not available yet. See [release notes](CHANGELOG.md), [known issues](KNOWN_ISSUES.md) and the [public release checklist](RELEASE_CHECKLIST.md).
+> **Release status:** v0.1.0 (build 32) has been published in [GitHub Releases](../../releases/tag/v0.1.0). The APK is 33.45 MiB. This is an early-access build with known issues. Corresponding source code and firmware redistribution clearance are still pending; see the [release checklist](RELEASE_CHECKLIST.md) and [known issues](KNOWN_ISSUES.md).
 
 [Releases](../../releases) · [Report a bug](../../issues/new/choose) · [Telegram community](https://t.me/+r3z5_S51igU4ZTA9)
 
@@ -154,7 +154,7 @@ Older Android versions and older ARM64 processors have not been fully validated.
 
 ### Step 1 — Download the APK
 
-Once a public build is available, download it from the Releases section of this repository.
+The v0.1.0 APK is currently listed in the [Releases section](../../releases/tag/v0.1.0). Public redistribution clearance and corresponding source publication remain pending.
 
 ### Step 2 — Install
 
@@ -162,7 +162,7 @@ Open the downloaded APK and allow installation from your selected file manager o
 
 ### Step 3 — Prepare Game Files
 
-For the current private test APK, you only need your own legally obtained Persona 3 FES PS2 ISO. The app initializes its integrated PS2 firmware automatically; there is no separate BIOS selection or configuration step.
+For the current APK (build 32), you only need your own legally obtained Persona 3 FES PS2 ISO. The app initializes its integrated PS2 firmware automatically; there is no separate BIOS selection or configuration step.
 
 **Public release note:** ISO-only onboarding is the intended experience. Distribution of the integrated proprietary firmware requires appropriate permission. If that permission is unavailable, a lawful firmware setup method will be needed before the public APK can be released.
 
@@ -308,6 +308,6 @@ Persona 3 FES and its associated characters, trademarks, artwork, music and othe
 
 This project is not affiliated with, endorsed by or sponsored by ATLUS, SEGA or Sony Interactive Entertainment.
 
-The original game ISO is not included and must be obtained legally by the user. The current private test build uses integrated PS2 firmware; public distribution remains subject to firmware redistribution rights.
+The original game ISO is not included and must be obtained legally by the user. The current build uses integrated PS2 firmware; public distribution remains subject to firmware redistribution rights.
 
 **Made for the Persona community.**
