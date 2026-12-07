@@ -35,7 +35,7 @@ Persona 3 FES Android Port is an unofficial, game-specific project designed to b
 
 Unlike traditional general-purpose emulator applications, this project provides a custom Persona-inspired interface, dedicated game launcher, integrated mod manager, customizable touchscreen controls and game-specific performance settings.
 
-The application uses a native ARM64 Android frontend with an embedded ARMSX2 execution core. No separately installed emulator is required. The original PS2 game remains emulated; this project is not a complete source-level or static recompilation of Persona 3 FES.
+The application uses a native ARM64 Android frontend with an embedded PS2 execution core. No separately installed emulator is required. The original PS2 game remains emulated; this project is not a complete source-level or static recompilation of Persona 3 FES.
 
 ## Features
 
