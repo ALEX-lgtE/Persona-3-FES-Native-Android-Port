@@ -2,11 +2,9 @@
 
 **Standalone Android Application | ARM64 | Vulkan | Early Access v0.1.0**
 
+> **Release status:** v0.1.0 is in early access. The current tested build is a private development APK (build 31). A public APK and matching source package are not available yet. See [release notes](CHANGELOG.md), [known issues](KNOWN_ISSUES.md) and the [public release checklist](RELEASE_CHECKLIST.md).
 
-
-
-\
-
+[Releases](../../releases) · [Report a bug](../../issues/new/choose) · [Telegram community](https://t.me/+r3z5_S51igU4ZTA9)
 
 ## About the Project
 
@@ -99,7 +97,7 @@ The application has been tested on a mid-range Android device.
 | Reported GPU utilization    |     13.16% |       15.29% |
 | Final application PSS       | 559.69 MiB |   554.67 MiB |
 
-These results were recorded during short gameplay tests. Performance varies depending on the device, graphics settings, location and enabled mods.
+These results were recorded during short gameplay tests on build 31. The thread sampler did not independently verify the actual IOP execution modes; the column labels refer to the selected settings. CPU/GPU values are core-reported timing metrics, not whole-device utilization. Performance varies depending on the device, graphics settings, location and enabled mods.
 
 Stable 30 FPS gameplay has been observed on Snapdragon 695. Sustained performance throughout the entire game has not yet been verified.
 
@@ -152,7 +150,7 @@ Open the downloaded APK and allow installation from your selected file manager o
 
 You must provide your own legally obtained Persona 3 FES PS2 ISO and required PS2 firmware.
 
-The game ISO and proprietary BIOS firmware are not distributed by this project.
+The planned public release will not include the game ISO or proprietary BIOS firmware. User-supplied firmware onboarding still needs to be prepared before public release.
 
 Follow the firmware setup instructions provided with the public build.
 
@@ -198,7 +196,7 @@ This is an early-access development release, not a fully finished port.
 
 ### Experimental 60 FPS
 
-- The experimental 60 FPS patch currently fails to activate reliably.
+- The experimental 60 FPS patch failed activation in the latest manual test; observed gameplay remained at 29–30 FPS.
 - Gameplay remains at approximately 30 FPS on the tested device.
 - Animation, movement and combat timing require further validation.
 - Keep this option disabled for normal gameplay.
@@ -247,7 +245,7 @@ Always export important backups to storage outside the application's private dir
 - [x] HD texture support
 - [x] Japanese Undub support
 - [x] Memory card saving and loading
-- [x] Save state functionality
+- [x] Save state functionality (partial validation; reliability issues remain)
 - [x] ARMv8-A compatibility build
 - [x] Inline IOP performance option
 - [ ] Reliable full backup and restoration
@@ -262,7 +260,7 @@ Join the Telegram community for development updates, announcements and discussio
 
 [Join Telegram](https://t.me/+r3z5_S51igU4ZTA9)
 
-Report bugs through the GitHub Issues section.
+Report bugs through [GitHub Issues](../../issues). See [KNOWN_ISSUES.md](KNOWN_ISSUES.md) before reporting.
 
 When reporting a bug, please include:
 
