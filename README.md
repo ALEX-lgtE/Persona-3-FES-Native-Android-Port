@@ -24,7 +24,7 @@ The application uses a native ARM64 Android frontend with an embedded ARMSX2 exe
 - Landscape gameplay.
 - Integrated graphics, audio and system settings.
 - Offline single-player gameplay.
-- External game ISO support.
+- ISO-only game setup in the current test build; no separate BIOS picker.
 - Small APK without bundled game ISO.
 
 ### Performance and Graphics
@@ -148,11 +148,9 @@ Open the downloaded APK and allow installation from your selected file manager o
 
 ### Step 3 — Prepare Game Files
 
-You must provide your own legally obtained Persona 3 FES PS2 ISO and required PS2 firmware.
+For the current private test APK, you only need your own legally obtained Persona 3 FES PS2 ISO. The app initializes its integrated PS2 firmware automatically; there is no separate BIOS selection or configuration step.
 
-The planned public release will not include the game ISO or proprietary BIOS firmware. User-supplied firmware onboarding still needs to be prepared before public release.
-
-Follow the firmware setup instructions provided with the public build.
+**Public release note:** ISO-only onboarding is the intended experience. Distribution of the integrated proprietary firmware requires appropriate permission. If that permission is unavailable, a lawful firmware setup method will be needed before the public APK can be released.
 
 ### Step 4 — Import the Game
 
@@ -296,6 +294,6 @@ Persona 3 FES and its associated characters, trademarks, artwork, music and othe
 
 This project is not affiliated with, endorsed by or sponsored by ATLUS, SEGA or Sony Interactive Entertainment.
 
-The original game and proprietary PS2 firmware must be obtained separately.
+The original game ISO is not included and must be obtained legally by the user. The current private test build uses integrated PS2 firmware; public distribution remains subject to firmware redistribution rights.
 
 **Made for the Persona community.**
