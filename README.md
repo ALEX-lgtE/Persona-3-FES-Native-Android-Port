@@ -6,6 +6,29 @@
 
 [Releases](../../releases) · [Report a bug](../../issues/new/choose) · [Telegram community](https://t.me/+r3z5_S51igU4ZTA9)
 
+## Mod Highlights
+
+The current APK includes an integrated mod manager with the following game-specific options. The primary supported game is **Persona 3 FES (USA) — SLUS-21621 / CRC 94A82AAA**.
+
+### Built-in patches (no separate patch download required)
+
+| Exact patch name | What it does | Current status |
+| --- | --- | --- |
+| **Widescreen 16:9** | Widescreen gameplay presentation | Earlier activation verified; compatibility varies |
+| **Mode 480p** | Progressive-scan display patch | Earlier activation verified |
+| **Controllable Party Members** | Allows direct control of party members in combat | Included; full combat validation pending |
+| **Experimental 60 FPS** | Attempts to increase the original gameplay frame rate | Activation failed in the latest test; keep disabled |
+
+### Supported importable mods (separate files required)
+
+| Mod name | What it adds | Current status |
+| --- | --- | --- |
+| **[Persona 3 FES HD Overhaul Project v0.14](https://gamebanana.com/wips/63624)** | High-resolution texture replacements (5,419 files in the tested package) | Visible texture improvement verified in earlier testing |
+| **[Persona 3 FES Undub v1.2](https://gamebanana.com/mods/292547)** | Japanese voice audio, with English/Japanese switching in the launcher | Japanese voices and combined HD texture gameplay verified in earlier testing |
+| **External PNACH import** | User-provided compatible USA patch files | Limited command support; not all patches work |
+
+The APK includes the mod controls and built-in patches, not the large HD Overhaul or Undub payloads. The latter require separately prepared compatible import packages; arbitrary original archives are not directly supported. Mod combinations and save-state compatibility are not guaranteed. See [known issues](KNOWN_ISSUES.md). All credit belongs to the original mod authors.
+
 ## About the Project
 
 Persona 3 FES Android Port is an unofficial, game-specific project designed to bring the classic PlayStation 2 experience to modern Android devices through a dedicated standalone application.
@@ -51,18 +74,9 @@ The application uses a native ARM64 Android frontend with an embedded ARMSX2 exe
 
 ### Mod Support
 
-- Persona 3 FES HD Overhaul.
-- Japanese Undub.
-- English and Japanese voice selection.
-- Widescreen 16:9 patch.
-- Progressive scan 480p patch.
-- Controllable Party Members patch.
-- Compatible external PNACH import.
-- Built-in mod management.
-
-Mod files are imported separately and are not included in the standard APK.
-
-Some mod combinations may not work correctly.
+- Integrated game-specific mod manager.
+- Built-in patches and separate mod package import.
+- See [Mod Highlights](#mod-highlights) for exact names and testing status.
 
 ### Save System
 
