@@ -23,8 +23,8 @@ The current APK includes an integrated mod manager with the following game-speci
 
 | Mod name | What it adds | Current status |
 | --- | --- | --- |
-| **[Persona 3 FES HD Overhaul Project v0.14](https://gamebanana.com/wips/63624)** | High-resolution texture replacements (5,419 files in the tested package) | Visible texture improvement verified in earlier testing |
-| **[Persona 3 FES Undub v1.2](https://gamebanana.com/mods/292547)** | Japanese voice audio, with English/Japanese switching in the launcher | Japanese voices and combined HD texture gameplay verified in earlier testing |
+| **[Persona 3 FES HD Overhaul Project v0.14](https://drive.google.com/file/d/1D9wem_C5RuPT75CdFrelxztKgFs-Qe-5/view?usp=drivesdk)** | High-resolution texture replacements (5,419 files in the tested package) | Visible texture improvement verified in earlier testing |
+| **[Persona 3 FES Undub v1.2](https://drive.google.com/file/d/1A1c0WTVWRlUIPBpNuB65QiP74CED5Lz-/view?usp=drivesdk)** | Japanese voice audio, with English/Japanese switching in the launcher | Japanese voices and combined HD texture gameplay verified in earlier testing |
 | **External PNACH import** | User-provided compatible USA patch files | Limited command support; not all patches work |
 
 The APK includes the mod controls and built-in patches, not the large HD Overhaul or Undub payloads. The latter require separately prepared compatible import packages; arbitrary original archives are not directly supported. Mod combinations and save-state compatibility are not guaranteed. See [known issues](KNOWN_ISSUES.md). All credit belongs to the original mod authors.
