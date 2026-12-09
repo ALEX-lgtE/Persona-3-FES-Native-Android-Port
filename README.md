@@ -1,10 +1,10 @@
 # Persona 3 FES — Android Port Project
 
-**Standalone Android Application | ARM64 | Vulkan | Early Access v0.1.0**
+**Standalone Android Application | ARM64 | Vulkan | Early Access v0.1.1**
 
-> **Release status:** v0.1.0 (build 32) has been published in [GitHub Releases](../../releases/tag/v0.1.0). The APK is 33.45 MiB. This is an early-access build with known issues. Corresponding source code and firmware redistribution clearance are still pending; see the [release checklist](RELEASE_CHECKLIST.md) and [known issues](KNOWN_ISSUES.md).
+> **Release status:** v0.1.1 (build 35) has been published in [GitHub Releases](../../releases/tag/v0.1.1). The APK is 33.46 MiB. This is an early-access build with known issues. Corresponding source code and firmware redistribution clearance are still pending; see the [release checklist](RELEASE_CHECKLIST.md) and [known issues](KNOWN_ISSUES.md).
 
-[Releases](../../releases) · [Report a bug](../../issues/new/choose) · [Telegram community](https://t.me/+r3z5_S51igU4ZTA9)
+[Latest release (v0.1.1)](../../releases/tag/v0.1.1) · [All releases](../../releases) · [Report a bug](../../issues/new/choose) · [Telegram community](https://t.me/+r3z5_S51igU4ZTA9)
 
 ## Mod Highlights
 
@@ -17,7 +17,7 @@ The current APK includes an integrated mod manager with the following game-speci
 | **Widescreen 16:9** | Widescreen gameplay presentation | Earlier activation verified; compatibility varies |
 | **Mode 480p** | Progressive-scan display patch | Earlier activation verified |
 | **Controllable Party Members** | Allows direct control of party members in combat | Included; full combat validation pending |
-| **Experimental 60 FPS** | Attempts to increase the original gameplay frame rate | Activation failed in the latest test; keep disabled |
+| **Built-in high FPS patch** | Selectable 30, 45 and 60 FPS modes in System Settings | USA only; 45/60 FPS tested, full-game timing validation pending |
 
 ### Supported importable mods (separate files required)
 
@@ -25,7 +25,6 @@ The current APK includes an integrated mod manager with the following game-speci
 | --- | --- | --- |
 | **[Persona 3 FES HD Overhaul Project v0.14](https://drive.google.com/file/d/1D9wem_C5RuPT75CdFrelxztKgFs-Qe-5/view?usp=drivesdk)** | High-resolution texture replacements (5,419 files in the tested package) | Visible texture improvement verified in earlier testing |
 | **[Persona 3 FES Undub v1.2](https://drive.google.com/file/d/1A1c0WTVWRlUIPBpNuB65QiP74CED5Lz-/view?usp=drivesdk)** | Japanese voice audio, with English/Japanese switching in the launcher | Japanese voices and combined HD texture gameplay verified in earlier testing |
-| **External PNACH import** | User-provided compatible USA patch files | Limited command support; not all patches work |
 
 The APK includes the mod controls and built-in patches, not the large HD Overhaul or Undub payloads. The latter require separately prepared compatible import packages; arbitrary original archives are not directly supported. Mod combinations and save-state compatibility are not guaranteed. See [known issues](KNOWN_ISSUES.md). All credit belongs to the original mod authors.
 
@@ -60,7 +59,9 @@ The application uses an ARM64 Android frontend with an embedded PS2 execution co
 - Inline and Threaded IOP CPU execution modes.
 - Game-specific CPU configuration for Snapdragon 695.
 - Real-time performance overlay displaying FPS, emulation speed, CPU/GPU timing utilization and battery temperature.
-- Experimental 60 FPS gameplay option.
+- Built-in 30, 45 and 60 FPS options in System Settings (high FPS modes require the USA version).
+- Improved FPS overlay accuracy.
+- Automatic Mali GPU detection and MaliSX2 driver import/download options for supported devices using Vulkan.
 
 ### Custom Touch Controls
 
@@ -82,7 +83,7 @@ The application uses an ARM64 Android frontend with an embedded PS2 execution co
 
 - Original PS2 in-game memory card saving.
 - Two virtual PS2 memory card slots.
-- Save states and load states.
+- Save states and load states with improved loading reliability and a consistent launcher/pause-menu interface.
 - Memory card backup and export.
 - Memory card import and restoration.
 - Automatic backup protection before memory card replacement.
@@ -115,6 +116,18 @@ These results were recorded during short gameplay tests on build 31. The thread 
 
 Stable 30 FPS gameplay has been observed on Snapdragon 695. Sustained performance throughout the entire game has not yet been verified.
 
+### High FPS mode validation
+
+Earlier integrated V17 tests on the same Snapdragon 695 device (build 34, before v0.1.1) recorded the following presentation rates:
+
+| Selected mode | FPS overlay average | Average emulation speed |
+| --- | ---: | ---: |
+| 30 FPS | 29.92 | 100.00% |
+| 45 FPS | 44.90 | 100.00% |
+| 60 FPS | 59.86 | 100.06% |
+
+The 45 FPS mode caps presentation at 45 FPS while using the corrected high-FPS game timing; it is not a separate 45 Hz simulation mode. The overlay measures completed/accepted presentations, not guaranteed display scanout. The final v0.1.1 includes the V18 timing correction, verified in a short 60 FPS Tartarus gameplay test. These are device-specific results, not full-game benchmarks or guaranteed performance.
+
 ## Supported Game Versions
 
 ### Recommended Version
@@ -145,7 +158,7 @@ Other regional versions have not been fully validated.
 ### GPU Compatibility
 
 - Qualcomm Adreno: Tested on Adreno 619.
-- ARM Mali: Existing system driver support retained; physical hardware testing pending.
+- ARM Mali / Immortalis: automatic detection and optional MaliSX2 driver import/download under Graphics Settings → Vulkan on supported devices. System drivers remain available; physical Mali testing is pending.
 - Other mobile GPUs: Not fully tested.
 
 Older Android versions and older ARM64 processors have not been fully validated.
@@ -154,7 +167,7 @@ Older Android versions and older ARM64 processors have not been fully validated.
 
 ### Step 1 — Download the APK
 
-The v0.1.0 APK is currently listed in the [Releases section](../../releases/tag/v0.1.0). Public redistribution clearance and corresponding source publication remain pending.
+The v0.1.1 APK is listed in the [latest release](../../releases/tag/v0.1.1). Existing users can update without uninstalling; back up important saves first. Public redistribution clearance and corresponding source publication remain pending.
 
 ### Step 2 — Install
 
@@ -162,9 +175,9 @@ Open the downloaded APK and allow installation from your selected file manager o
 
 ### Step 3 — Prepare Game Files
 
-For the current APK (build 32), you only need your own legally obtained Persona 3 FES PS2 ISO. The app initializes its integrated PS2 firmware automatically; there is no separate BIOS selection or configuration step.
+For the current APK (build 35), you only need your own legally obtained Persona 3 FES PS2 ISO. The app initializes its integrated PS2 firmware automatically; there is no separate BIOS selection or configuration step.
 
-**Public release note:** ISO-only onboarding is the intended experience. Distribution of the integrated proprietary firmware requires appropriate permission. If that permission is unavailable, a lawful firmware setup method will be needed before the public APK can be released.
+**Public release note:** ISO-only onboarding is the intended experience. Distribution of the integrated proprietary firmware requires appropriate permission. If that permission is unavailable, a lawful firmware setup method is required before further public distribution.
 
 ### Step 4 — Import the Game
 
@@ -185,10 +198,10 @@ For Snapdragon 695 and similar mid-range devices:
 | Game Speed          | 100%              |
 | Frame Limiter       | Enabled           |
 | IOP Execution       | Inline            |
-| Experimental 60 FPS | Disabled          |
+| Gameplay FPS        | 30 FPS initially  |
 | HD Textures         | Optional          |
 
-Increase the rendering resolution gradually if performance remains stable.
+Increase the rendering resolution gradually if performance remains stable. On the USA version, try 45 or 60 FPS in System Settings if the device can maintain normal game speed. Restart the game to apply timing changes. Use English voices for high FPS modes; Japanese Undub compatibility with these modes is not verified.
 
 If you experience graphics problems, try the OpenGL renderer or lower the internal resolution.
 
@@ -206,17 +219,16 @@ The current importer expects specifically prepared compatible packages for HD Ov
 
 This is an early-access development release, not a fully finished port.
 
-### Experimental 60 FPS
+### High FPS modes
 
-- The experimental 60 FPS patch failed activation in the latest manual test; observed gameplay remained at 29–30 FPS.
-- Gameplay remains at approximately 30 FPS on the tested device.
-- Animation, movement and combat timing require further validation.
-- Keep this option disabled for normal gameplay.
+- Built-in 45/60 FPS modes currently support the USA version only.
+- Some scenes and UI animations may appear faster; full-game timing and stability are not yet verified.
+- 30 FPS is recommended for low-end devices or if timing or performance issues occur.
+- Japanese Undub compatibility with high FPS modes is not verified; use English voices.
 
 ### Mods
 
 - Some mods may fail to activate.
-- External PNACH compatibility is limited.
 - Certain mod combinations may conflict.
 - Most custom mod functionality targets the USA version.
 - Changing mods may require restarting gameplay.
@@ -257,12 +269,13 @@ Always export important backups to storage outside the application's private dir
 - [x] HD texture support
 - [x] Japanese Undub support
 - [x] Memory card saving and loading
-- [x] Save state functionality (partial validation; reliability issues remain)
+- [x] Save/load state improvements (cross-build and mod compatibility still limited)
 - [x] ARMv8-A compatibility build
 - [x] Inline IOP performance option
 - [ ] Reliable full backup and restoration
 - [ ] Reliable mod-aware save state compatibility
-- [ ] Working 60 FPS gameplay
+- [x] Built-in 30/45/60 FPS selection and high FPS gameplay tested on Snapdragon 695
+- [x] MaliSX2 driver selection/import/download UI
 - [ ] Physical Mali GPU validation
 - [ ] Full-game stability verification
 
