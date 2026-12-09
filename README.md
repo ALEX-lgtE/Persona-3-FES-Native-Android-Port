@@ -1,4 +1,4 @@
-# Persona 3 FES — Native Android Port Project
+# Persona 3 FES — Android Port Project
 
 **Standalone Android Application | ARM64 | Vulkan | Early Access v0.1.0**
 
@@ -35,7 +35,7 @@ Persona 3 FES Android Port is an unofficial, game-specific project designed to b
 
 Unlike traditional general-purpose emulator applications, this project provides a custom Persona-inspired interface, dedicated game launcher, integrated mod manager, customizable touchscreen controls and game-specific performance settings.
 
-The application uses a native ARM64 Android frontend with an embedded PS2 execution core. No separately installed emulator is required. The original PS2 game remains emulated; this project is not a complete source-level or static recompilation of Persona 3 FES.
+The application uses an ARM64 Android frontend with an embedded PS2 execution core. No separately installed emulator is required. The original PS2 game remains emulated; this project is not a complete source-level or static recompilation of Persona 3 FES.
 
 ## Features
 
@@ -52,7 +52,7 @@ The application uses a native ARM64 Android frontend with an embedded PS2 execut
 
 ### Performance and Graphics
 
-- ARM64 native execution core.
+- ARM64 execution core.
 - ARMv8-A baseline compilation for broader CPU compatibility.
 - Vulkan and OpenGL rendering options.
 - Adjustable internal rendering resolution.
@@ -145,7 +145,7 @@ Other regional versions have not been fully validated.
 ### GPU Compatibility
 
 - Qualcomm Adreno: Tested on Adreno 619.
-- ARM Mali: Existing native driver support retained; physical hardware testing pending.
+- ARM Mali: Existing system driver support retained; physical hardware testing pending.
 - Other mobile GPUs: Not fully tested.
 
 Older Android versions and older ARM64 processors have not been fully validated.
@@ -223,7 +223,7 @@ This is an early-access development release, not a fully finished port.
 
 ### Save States and Load States
 
-- Save states may not restore correctly after changing mods or updating the native engine.
+- Save states may not restore correctly after changing mods or updating the execution core.
 - Older save states may lack mod compatibility metadata.
 - Save states created using different regional game versions are not interchangeable.
 - Save state compatibility between different builds is not guaranteed.
